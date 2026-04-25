@@ -1,0 +1,30 @@
+# GENZ FITNESS – Environment Variables
+# Copy this file to .env and fill in your real values
+
+# ── Server ──────────────────────────────
+PORT=3000
+
+# ── Admin ───────────────────────────────
+ADMIN_TOKEN=genz_admin_2025
+
+# ── WhatsApp ─────────────────────────────
+# Your WhatsApp number (with country code, no +)
+WHATSAPP_NUMBER=918122229652
+
+# ── UPI / Payment ────────────────────────
+UPI_ID=caregenzgroup@indianbk
+
+# ── Email Notifications ──────────────────
+# Customer reports go to BOTH these emails
+ADMIN_EMAIL_1=genzrecreations@gmail.com
+ADMIN_EMAIL_2=Genzfitness@45567
+
+# SMTP settings (Gmail recommended)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=genzrecreations@gmail.com
+
+# Gmail App Password (not your regular password)
+# Go to: Google Account → Security → 2-Step Verification → App Passwords
+# Generate a password for "Mail" and put it here
+SMTP_PASS=your_gmail_app_password_here
